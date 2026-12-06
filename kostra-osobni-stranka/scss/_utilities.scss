@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+$strany: ("t": top, "b": bottom, "l": left, "r": right);
+
+@each $zkratka, $smer in $strany {
+  @for $i from 1 through 4 {
+    .m#{$zkratka}-#{$i} {
+      margin-#{$smer}: $krok * $i;
+    }
+
+    .p#{$zkratka}-#{$i} {
+      padding-#{$smer}: $krok * $i;
+    }
+  }
+}
+
+@for $i from 1 through 4 {
+  .m-#{$i} {
+    margin: $krok * $i;
+  }
+
+  .p-#{$i} {
+    padding: $krok * $i;
+  }
+}

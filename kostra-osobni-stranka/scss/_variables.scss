@@ -1,0 +1,29 @@
+$sloupce: 12;
+$krok: 0.5rem;
+$tablet: 1024px;
+$mobil: 768px;
+
+$stavy: (
+  "info": #0d6efd,
+  "success": #198754,
+  "warning": #ffc107,
+  "danger": #dc3545
+);
+
+$motiv-svetly: (
+  "bg": #f3f6fb,
+  "surface": #ffffff,
+  "text": #172033,
+  "muted": #5e6b80,
+  "border": #dce5f0,
+  "accent": #2a6fd6
+);
+
+$motiv-tmavy: (
+  "bg": #0c1422,
+  "surface": #141f31,
+  "text": #eef4ff,
+  "muted": #aab8cd,
+  "border": #2a3950,
+  "accent": #8ab4ff
+);

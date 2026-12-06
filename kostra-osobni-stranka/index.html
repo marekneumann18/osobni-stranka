@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Marek Neumann – osobní stránka</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.min.css">
+  <link rel="stylesheet" href="css/tlacitko.min.css">
 </head>
 
 <body>
@@ -26,40 +26,53 @@
     </nav>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" tabindex="-1">
 
-    <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
+    <section id="o-mne" class="card m-4 p-4" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi beatae fugiat error earum, tenetur maxime, quas,
-        nemo officia deserunt corrupti
-        inventore cum quod quaerat quasi at debitis magnam atque perspiciatis?</p>
+  
+      <img src="img/IMG_7378.webp" alt="Portrét Marka v obleku pořízený před zrcadlem">
+      <p>Studuji informační technologie a na této stránce představuji své školní projekty, zájmy a dovednosti.</p>
     </section>
 
-    <section id="projekty" aria-labelledby="projekty-nadpis">
+    <section id="upozorneni" class="m-4 p-4" aria-labelledby="upozorneni-nadpis">
+      <h2 id="upozorneni-nadpis">Ukázky stavových upozornění</h2>
+      <p class="alert alert-info">Informace: ukázka informačního stavu.</p>
+      <p class="alert alert-success">Úspěch: ukázka úspěšného stavu.</p>
+      <p class="alert alert-warning">Upozornění: ukázka varovného stavu.</p>
+      <p class="alert alert-danger">Nebezpečí: ukázka chybového stavu.</p>
+    </section>
+
+    <section id="tlacitka" class="m-4 p-4" aria-labelledby="tlacitka-nadpis">
+      <h2 id="tlacitka-nadpis">Ukázky tlačítek</h2>
+      <button class="btn btn-primary" type="button">Primární tlačítko</button>
+      <button class="btn btn-warning" type="button">Varovné tlačítko</button>
+    </section>
+
+    <section id="projekty" class="m-4 p-4" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
-      <article class="card">
-        <h3>jecna-c3a</h3>
-        <p>skolni web</p>
-        <img src="img/jecna.png" alt="nic">
-      </article>
-      <article class="card">
-        <h3>platformer</h3>
-        <p>platformova hra</p>
-      </article>
-      <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
-      </article>
+      <div class="row">
+        <article class="card col-4 m-2 p-4">
+          <h3>Ječná C3a</h3>
+          <p>Webový přehled školních suplování a rozvrhu pro třídu C3a.</p>
+          <img src="img/jecna.png" alt="Rozhraní webu Suplování Ječná s rozvrhem třídy C3a">
+        </article>
+        <article class="card col-4 m-2 p-4">
+          <h3>Plošinová hra</h3>
+          <p>Ukázka hry s postavou, která překonává plošiny.</p>
+          <img src="img/IMG2.webp" alt="Ukázka plošinové hry s postavou a kamennými plošinami">
+        </article>
+        <article class="card col-4 m-2 p-4">
+          <h3>Další projekt</h3>
+          <p>Podrobnosti doplním později.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
+    <section id="dovednosti" class="m-4 p-4" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled dovedností a úrovně</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -68,22 +81,22 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">stolni tenis</th>
-            <td>1062 elo</td>
+            <th scope="row">Stolní tenis</th>
+            <td>1069 Elo</td>
           </tr>
           <tr>
-            <th scope="row">skladani rubikovy kostky</th>
+            <th scope="row">Skládání Rubikovy kostky</th>
             <td>středně pokročilý</td>
           </tr>
           <tr>
-            <th scope="row">tanec</th>
+            <th scope="row">Tanec</th>
             <td>dobrá</td>
           </tr>
         </tbody>
       </table>
     </section>
 
-    <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
+    <section id="kontakt" class="card m-4 p-4" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
         <p>E-mail: <a href="mailto:marekneumann18@gmail.com">marekneumann18@gmail.com</a></p>
