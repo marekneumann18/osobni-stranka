@@ -161,6 +161,25 @@ section h2 {
     color: var(--muted);
     font-size: 1.05rem;
   }
+
+  blockquote {
+    margin: 1.25rem 0 0;
+    padding-left: 1rem;
+    border-left: 0.25rem solid var(--accent);
+
+    p {
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 0.35rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      text-align: left;
+    }
+  }
 }
 
 table {
