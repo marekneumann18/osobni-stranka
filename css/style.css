@@ -309,11 +309,32 @@ td {
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding-top: 1rem;
+}
+
 body {
   margin: 0;
   background-color: var(--bg);
   color: var(--text);
   font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 100;
+  top: 0.5rem;
+  left: 0.5rem;
+  min-height: 44px;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border: 2px solid var(--text);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 .site-header,
@@ -359,6 +380,22 @@ td {
 
 a {
   color: var(--link);
+}
+
+.site-header nav a {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+address a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  overflow-wrap: anywhere;
 }
 a:focus-visible {
   outline: 3px solid currentColor;
