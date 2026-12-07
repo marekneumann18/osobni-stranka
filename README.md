@@ -10,3 +10,4 @@ Osobní stránka Marka Neumanna s informacemi o projektech, zájmech a dovednost
 | Tmavý režim | Při systémové volbě tmavého vzhledu se mění barvy pozadí, textu i odkazů a prohlížeč použije tmavé schéma ovládacích prvků. |
 | Vyšší kontrast | Při požadavku na vyšší kontrast se používají černobílé plochy, výraznější okraje a podtržené odkazy bez obrázků na pozadí. |
 | Omezený pohyb | Při požadavku na omezení pohybu se vypne plynulé rolování i pohybový přechod karet. |
+| Omezená průhlednost | Při požadavku na omezení průhlednosti mají karty plné pozadí a bez rozostření. |

@@ -341,6 +341,10 @@ table {
 .card {
   border: 1px solid var(--border);
   border-radius: 0.5rem;
+  background-color: var(--surface);
+  background-color: color-mix(in srgb, var(--surface) 88%, transparent);
+  -webkit-backdrop-filter: blur(0.75rem);
+  backdrop-filter: blur(0.75rem);
 }
 
 table {
@@ -436,5 +440,13 @@ a:focus-visible {
 
   .card:hover {
     transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }
