@@ -361,62 +361,51 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-.alert {
-  padding: 1rem;
-  border: 1px solid;
-  border-radius: 0.25rem;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .alert {
-    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+@media (prefers-contrast: more) {
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --border: #000000;
+    --link: #0000b8;
+  }
+
+  .card {
+    border: 2px solid currentColor;
+    box-shadow: none;
+  }
+
+  table {
+    border: 2px solid currentColor;
+  }
+
+  th,
+  td {
+    border-bottom: 2px solid currentColor;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  body,
+  .site-header,
+  main,
+  section,
+  article,
+  table,
+  footer {
+    background-image: none;
   }
 }
 
-.alert-info {
-  background-color: rgb(88.6117647059%, 93.1764705882%, 99.9058823529%);
-  border-color: rgb(0.5985213758%, 29.6268081003%, 72.4210864674%);
-  color: rgb(0.3847637416%, 19.0458052073%, 46.556412729%);
-}
-
-.alert-success {
-  background-color: rgb(86.1029411765%, 97.4264705882%, 92.1764705882%);
-  border-color: rgb(6.862745098%, 37.0588235294%, 23.0588235294%);
-  color: rgb(4.4117647059%, 23.8235294118%, 14.8235294118%);
-}
-
-.alert-warning {
-  background-color: rgb(100%, 97.0823529412%, 88.3294117647%);
-  border-color: rgb(71.9215686275%, 53.9411764706%, 0%);
-  color: rgb(46.2352941176%, 34.6764705882%, 0%);
-}
-
-.alert-danger {
-  background-color: rgb(98.3529411765%, 90.4941176471%, 91.2470588235%);
-  border-color: rgb(63.8739141226%, 11.067262348%, 16.1265822785%);
-  color: rgb(41.061801936%, 7.1146686523%, 10.3670886076%);
-}
-
-@media (prefers-color-scheme: dark) {
-  .alert-info {
-    background-color: rgb(0.2137576342%, 10.581002893%, 25.8646737383%);
-    border-color: rgb(19.3333333333%, 51.6666666667%, 99.3333333333%);
-    color: rgb(66.7843137255%, 80.0980392157%, 99.7254901961%);
-  }
-  .alert-success {
-    background-color: rgb(2.4509803922%, 13.2352941176%, 8.2352941176%);
-    border-color: rgb(13.0208333333%, 70.3125%, 43.75%);
-    color: rgb(59.4669117647%, 92.493872549%, 77.181372549%);
-  }
-  .alert-warning {
-    background-color: rgb(25.6862745098%, 19.2647058824%, 0%);
-    border-color: rgb(100%, 79.3333333333%, 17.3333333333%);
-    color: rgb(100%, 91.4901960784%, 65.9607843137%);
-  }
-  .alert-danger {
-    background-color: rgb(22.8121121866%, 3.9525936957%, 5.7594936709%);
-    border-color: rgb(88.3333333333%, 32.6666666667%, 38%);
-    color: rgb(95.1960784314%, 72.2745098039%, 74.4705882353%);
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    color-scheme: dark;
+    --bg: #000000;
+    --surface: #000000;
+    --text: #ffffff;
+    --border: #ffffff;
+    --link: #8ab4f8;
   }
 }
-
-/*# sourceMappingURL=style.css.map */

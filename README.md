@@ -8,3 +8,4 @@ Osobní stránka Marka Neumanna s informacemi o projektech, zájmech a dovednost
 | --- | --- |
 | Šířka okna | Rozvržení přechází z jednoho na dva a tři sloupce při 40em, 60em a 80em a navigace se z úzkého sloupce skládá do řádku. |
 | Tmavý režim | Při systémové volbě tmavého vzhledu se mění barvy pozadí, textu i odkazů a prohlížeč použije tmavé schéma ovládacích prvků. |
+| Vyšší kontrast | Při požadavku na vyšší kontrast se používají černobílé plochy, výraznější okraje a podtržené odkazy bez obrázků na pozadí. |
