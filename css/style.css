@@ -292,7 +292,7 @@ td {
   --surface: #ffffff;
   --text: #212529;
   --border: #dee2e6;
-  --link: #ff0000;
+  --link: #004080;
 }
 
 @media (prefers-color-scheme: dark) {
