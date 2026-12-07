@@ -450,3 +450,27 @@ a:focus-visible {
     backdrop-filter: none;
   }
 }
+
+@media (forced-colors: active) {
+  .card,
+  table {
+    border: 1px solid CanvasText;
+    background-color: Canvas;
+    color: CanvasText;
+    box-shadow: none;
+  }
+
+  th,
+  td {
+    border-color: CanvasText;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+}
