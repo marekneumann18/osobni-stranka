@@ -2,13 +2,13 @@
 
 Osobní stránka Marka Neumanna s informacemi o projektech, zájmech a dovednostech.
 
-## Nasazená stránka
+## Adresa GitHub Pages
 
 [marekneumann18.github.io/osobni-stranka](https://marekneumann18.github.io/osobni-stranka/)
 
-Web se nasazuje přes GitHub Actions po každém pushi do větve `main`. Pro první
-nasazení musí být v nastavení repozitáře v **Settings → Pages → Build and
-deployment → Source** vybráno **GitHub Actions**.
+Po aktivaci GitHub Pages se web nasazuje přes GitHub Actions po každém pushi do
+větve `main`. Pro první nasazení musí být v nastavení repozitáře v **Settings →
+Pages → Build and deployment → Source** vybráno **GitHub Actions**.
 
 ## Media rules
 
